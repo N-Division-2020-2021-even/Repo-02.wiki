@@ -15,4 +15,6 @@
 |12.|Is there any feature you want to be added in the machine?|It should clean both side of the window|Function|
 
 Problem Defination.
+
+
 Plan and design an automatic ‘wiping machine’ to clean window. Taking client’s requirements into consideration, total build cost of machine is set up-to Rs.4000. To achieve good portability, machine dimension is kept 1ft*1ft*1ft. It runs on battery and should be fitted with 3 to 4 cells. It is inserted with indication or beep after completion of its work. The machine is capable of wiping the window for atleast 10 seconds. It is fitted with a timer.Two special features of the machine are, it can be moved from one place to another place easily and it can clean both the sides of the window.
