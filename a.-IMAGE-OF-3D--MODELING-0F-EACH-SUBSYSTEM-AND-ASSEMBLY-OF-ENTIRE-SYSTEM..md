@@ -52,4 +52,4 @@ ______PARTS_________
 
 >SCISSOR LINK.
 
-![Screenshot (99)](https://user-images.githubusercontent.com/83771917/125388862-e7ab0100-e3bd-11eb-9712-be6b3cb2a418.png)
+![Screenshot (99)](https://user-images.githubusercontent.com/83771917/125388862-e7ab0100-e3bd-11eb-9712-be6b3cb2a418.png).
