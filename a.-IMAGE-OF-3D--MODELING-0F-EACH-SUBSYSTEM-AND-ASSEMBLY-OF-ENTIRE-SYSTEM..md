@@ -56,4 +56,7 @@ ______PARTS_________
 
 
 ANIMATION OF 3D MODEL.
+
+
+
 ![ezgif com-gif-maker (3)](https://user-images.githubusercontent.com/83771917/128143355-3c44a8fa-080f-40be-b3cf-735f0a3bd91c.gif)
