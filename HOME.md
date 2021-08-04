@@ -1,6 +1,7 @@
 Welcome to the Repo-02 wiki!
+![Screenshot (110)](https://user-images.githubusercontent.com/83771917/128132204-63098d39-9b09-46e5-b825-e16208b9c395.png)
 
-![f06878922455f7e8ed03bef91675c08d](https://user-images.githubusercontent.com/83771917/128131868-c84d1eb4-3f90-4bdc-ace9-0424d951458f.jpg)
+
 
 
 
